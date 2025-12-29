@@ -1,0 +1,333 @@
+body {
+    font-family: Arial;
+    margin: 0;
+}
+
+header {
+    background-color: #1e90ff;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+nav {
+    background-color: #333;
+    text-align: center;
+    padding: 10px;
+}
+
+nav button {
+    padding: 8px 15px;
+    margin: 5px;
+    cursor: pointer;
+}
+
+section {
+    display: none;
+    padding: 30px;
+    text-align: center;
+}
+
+.course {
+    border: 1px solid #ccc;
+    padding: 15px;
+    margin: 15px;
+}
+
+.course-img {
+    width: 200px;
+    height: 120px;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto 10px auto;
+}
+
+/* Attractive buttons */
+button.btn {
+    background-color: #1e90ff;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    margin: 10px 5px;
+    cursor: pointer;
+    font-size: 16px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+button.btn:hover {
+    background-color: #005cbf;
+    transform: scale(1.05);
+}
+
+/* Form container */
+.form-container {
+    width: 350px;
+    margin: 50px auto;
+    padding: 30px;
+    background-color: #f7f7f7;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+.form-container h2 {
+    margin-bottom: 20px;
+    color: #1e90ff;
+}
+
+.form-container label {
+    display: block;
+    text-align: left;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+.form-container input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+}
+
+span.link {
+    color: #1e90ff;
+    cursor: pointer;
+    text-decoration: underline;
+}
+
+span.link:hover {
+    color: #005cbf;
+}
+
+ul {
+    list-style-position: inside;
+    margin-top: 10px;
+}
+/* Buttons */
+button.btn {
+    background-color: #1e90ff;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    margin: 10px 5px;
+    cursor: pointer;
+    font-size: 16px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+button.btn:hover {
+    background-color: #005cbf;
+    transform: scale(1.05);
+}
+
+/* Clickable point links */
+span.link {
+    color: #1e90ff;
+    cursor: pointer;
+    text-decoration: underline;
+}
+
+span.link:hover {
+    color: #005cbf;
+}
+/* Home Section */
+#home {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: linear-gradient(120deg, #1e90ff, #00bfff);
+    background-size: 200% 200%;
+    animation: gradientAnimation 10s ease infinite;
+    color: white;
+    position: relative;
+    overflow: hidden;
+}
+
+.home-container h2 {
+    font-size: 48px;
+    margin-bottom: 20px;
+    animation: fadeInUp 1s ease forwards;
+}
+
+.home-container p {
+    font-size: 20px;
+    margin-bottom: 30px;
+    animation: fadeInUp 1.2s ease forwards;
+}
+
+.btn-cta {
+    background-color: white;
+    color: #1e90ff;
+    padding: 15px 30px;
+    border-radius: 8px;
+    font-weight: bold;
+    text-transform: uppercase;
+    transition: transform 0.3s, background 0.3s;
+    animation: fadeInUp 1.5s ease forwards;
+}
+
+.btn-cta:hover {
+    transform: scale(1.1);
+    background-color: #f0f0f0;
+}
+
+/* Background Gradient Animation */
+@keyframes gradientAnimation {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* Text Fade In Up Animation */
+@keyframes fadeInUp {
+    0% { opacity: 0; transform: translateY(30px);}
+    100% { opacity: 1; transform: translateY(0);}
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .home-container h2 {
+        font-size: 36px;
+    }
+    .home-container p {
+        font-size: 16px;
+    }
+    .btn-cta {
+        padding: 12px 25px;
+        font-size: 14px;
+    }
+}
+/* Home Info Box */
+.home-info {
+    display: none; /* hidden initially */
+    background: white;
+    color: #333;
+    padding: 20px;
+    border-radius: 10px;
+    margin-top: 30px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    max-width: 600px;
+    text-align: left;
+    animation: fadeIn 0.5s ease forwards;
+}
+
+.home-info h3 {
+    color: #1e90ff;
+    margin-bottom: 10px;
+}
+
+.home-info p {
+    font-size: 16px;
+    line-height: 1.5;
+    margin-bottom: 15px;
+}
+
+/* Small Button */
+.btn-small {
+    background-color: #1e90ff;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-small:hover {
+    background-color: #005cbf;
+}
+
+/* Fade In Animation */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px);}
+    to { opacity: 1; transform: translateY(0);}
+}
+/* About Section */
+#about {
+    padding: 60px 20px;
+    background-color: #f0f8ff;
+    text-align: center;
+}
+
+.about-container {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+#about h2 {
+    color: #1e90ff;
+    font-size: 36px;
+    margin-bottom: 20px;
+    animation: fadeInUp 1s ease forwards;
+}
+
+.about-intro {
+    font-size: 18px;
+    margin-bottom: 40px;
+    color: #333;
+    animation: fadeInUp 1.2s ease forwards;
+}
+
+.features {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+
+.feature-card {
+    background: #1e90ff;
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+    width: 250px;
+    box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s, background 0.3s;
+    cursor: pointer;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+    background-color: #005cbf;
+}
+
+.feature-card h3 {
+    margin-bottom: 10px;
+    font-size: 20px;
+}
+
+.feature-card p {
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+.about-conclusion {
+    font-size: 16px;
+    color: #333;
+    margin-top: 40px;
+    line-height: 1.6;
+    animation: fadeInUp 1.5s ease forwards;
+}
+
+/* Text Animation */
+@keyframes fadeInUp {
+    0% { opacity: 0; transform: translateY(20px);}
+    100% { opacity: 1; transform: translateY(0);}
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .features {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .feature-card {
+        width: 80%;
+    }
+}

@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>E-Learning Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body onload="showPage('home')">
+
+<header>
+    <h1>E-Learning Platform</h1>
+    <p>Learn Anytime, Anywhere</p>
+</header>
+
+<nav>
+    <button onclick="showPage('home')">Home</button>
+    <button onclick="showPage('about')">About</button>
+    <button onclick="showPage('courses')">Courses</button>
+    <button onclick="showPage('contact')">Contact</button>
+    <button onclick="showPage('login')">Login</button>
+    <button onclick="showPage('signup')">Sign Up</button>
+</nav>
+
+<!-- HOME -->
+<section id="home">
+    <div class="home-container">
+        <h2>Welcome to LearnHub</h2>
+        <p>This E-Learning website helps students gain knowledge and improve skills through online courses.</p>
+        <button class="btn-cta" id="getStartedBtn">Get Started</button>
+
+        <!-- Hidden info box -->
+        <div id="homeInfo" class="home-info">
+            <h3>About LearnHub</h3>
+            <p>
+                LearnHub offers high-quality online courses in Web Development, Programming, Python, Java, and more.
+                You can learn at your own pace, complete interactive exercises, earn certificates, and join a community of learners worldwide.
+            </p>
+            <button class="btn-small" id="closeInfoBtn">Close</button>
+        </div>
+    </div>
+</section>
+
+
+<!-- ABOUT SECTION -->
+<section id="about">
+    <div class="about-container">
+      <h2>About LearnHub</h2>
+      <p class="about-intro">
+        LearnHub is an online learning platform dedicated to helping students and professionals gain knowledge and improve skills through high-quality courses.
+      </p>
+  
+      <div class="features">
+        <div class="feature-card">
+          <h3>Interactive Courses</h3>
+          <p>Engage with hands-on exercises, quizzes, and real-world projects to master skills effectively.</p>
+        </div>
+  
+        <div class="feature-card">
+          <h3>Flexible Learning</h3>
+          <p>Learn at your own pace, anytime, anywhere, using our web-based platform.</p>
+        </div>
+  
+        <div class="feature-card">
+          <h3>Certified Programs</h3>
+          <p>Earn verified certificates after course completion to showcase your skills.</p>
+        </div>
+  
+        <div class="feature-card">
+          <h3>Expert Guidance</h3>
+          <p>Learn from experienced instructors who provide support and guidance throughout your learning journey.</p>
+        </div>
+      </div>
+  
+      <p class="about-conclusion">
+        Join thousands of learners worldwide and take your skills to the next level with LearnHub!
+      </p>
+    </div>
+  </section>
+  
+<!-- COURSES -->
+<section id="courses">
+    <h2>Our Courses</h2>
+
+    <div id="courseList">
+        <div class="course">
+
+            <h3>HTML & CSS</h3>
+            <button class="btn" onclick="openCourse('html')">Start Course</button>
+        </div>
+        <div class="course">
+           
+            <h3>Java Programming</h3>
+            <button class="btn" onclick="openCourse('java')">Start Course</button>
+        </div>
+        <div class="course">
+            
+            <h3>Python Programming</h3>
+            <button class="btn" onclick="openCourse('python')">Start Course</button>
+        </div>
+    </div>
+
+    <!-- COURSE DETAILS -->
+<div id="courseDetails" style="display:none;">
+   
+    <h3 id="courseTitle"></h3>
+    <p id="courseDesc"></p>
+    <ul id="mainPoints"></ul>
+    <button class="btn" onclick="showDetailedCourse()">Start Full Course</button><br><br>
+    <button class="btn" onclick="backToCourses()">Back to Courses</button>
+</div>
+
+<!-- POINT DETAILS -->
+<div id="pointDetails" style="display:none;">
+    <h4 id="pointTitle"></h4>
+    <p id="pointDesc"></p>
+    <button class="btn" onclick="backToCourseDetails()">Back to Points</button>
+</div>
+
+    <!-- FULL DETAILED COURSE -->
+    <div id="detailedCourse" style="display:none;">
+        <h3 id="detailedTitle"></h3>
+        <ul id="detailedPoints"></ul>
+        <button class="btn" onclick="backToCourses()">Back to Courses</button>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+    <h2>Contact Us</h2>
+    <p>If you face any difficulties, feel free to contact us:</p>
+    <p><b>Email:</b> support@elearning.com</p>
+    <p><b>Phone:</b> 9876543210</p>
+</section>
+
+<!-- LOGIN -->
+<section id="login">
+    <div class="form-container">
+        <h2>Login</h2>
+        <form onsubmit="loginUser(event)">
+            <label>Username</label>
+            <input type="text" placeholder="Enter your username" required>
+
+            <label>Password</label>
+            <input type="password" placeholder="Enter your password" required>
+
+            <button class="btn" type="submit">Login</button>
+            <p>New user? <span class="link" onclick="showPage('signup')">Sign Up</span></p>
+        </form>
+    </div>
+</section>
+
+<!-- SIGN UP -->
+<section id="signup">
+    <div class="form-container">
+        <h2>Sign Up</h2>
+        <form onsubmit="registerUser(event)">
+            <label>Name</label>
+            <input type="text" placeholder="Enter your name" required>
+
+            <label>Email</label>
+            <input type="email" placeholder="Enter your email" required>
+
+            <label>Password</label>
+            <input type="password" placeholder="Enter your password" required>
+
+            <button class="btn" type="submit">Register</button>
+            <p>Already have an account? <span class="link" onclick="showPage('login')">Login</span></p>
+        </form>
+    </div>
+</section>
+
+<footer>
+    <p>© 2025 E-Learning Website</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
